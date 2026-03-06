@@ -1,0 +1,20 @@
+{
+  "name": "ai-speaking-coach",
+  "version": "1.0.0",
+  "description": "AI 口语陪练 Demo - 学习目标、对话练习、智能反馈、学习计划生成",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "vue": "^3.4.15"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.3",
+    "vite": "^5.0.12",
+    "vitest": "^1.2.2"
+  }
+}

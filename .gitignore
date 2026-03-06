@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.output/
+.vite/
+.temp/
+.cache/
+coverage/
+.DS_Store
+Thumbs.db
